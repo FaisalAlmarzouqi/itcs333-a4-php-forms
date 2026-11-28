@@ -14,6 +14,5 @@ function validate_email(string $v): bool
 function validate_length(string $v, int $min, int $max): bool
 {
     $length = mb_strlen($v, 'UTF-8');
-
     return $length >= $min && $length <= $max;
 }

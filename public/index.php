@@ -9,7 +9,6 @@ $email = '';
 $message = '';
 
 $errors = [];
-
 // Check whether the request is POST
 if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
 
